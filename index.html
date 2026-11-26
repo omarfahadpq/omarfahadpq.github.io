@@ -105,7 +105,7 @@ button{font:inherit;color:inherit}
 .lock .tag::after{content:"";position:absolute;top:50%;left:100%;width:14px;height:1.5px;background:var(--mirsad)}
 [dir=rtl] .lock .tag{right:auto;left:calc(100% + 14px)}
 [dir=rtl] .lock .tag::after{left:auto;right:100%}
-@media(max-width:900px){.lock .tag{display:none}}
+@media(max-width:900px){.lock .tag{top:auto;bottom:-34px;left:50%;right:auto;transform:translateX(-50%);font-size:12px}.lock .tag::after{top:auto;bottom:100%;left:50%;width:1.5px;height:8px}[dir=rtl] .lock .tag{left:50%;right:auto}[dir=rtl] .lock .tag::after{left:50%;right:auto}}
 [lang=ar] .tag{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:13px}
 .meta-card{position:absolute;bottom:30%;left:-12%;background:color-mix(in srgb,var(--surface) 86%,transparent);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:13px;line-height:1.45;box-shadow:0 12px 30px -12px rgba(0,0,0,.35)}
 [dir=rtl] .meta-card{left:auto;right:-12%}
